@@ -1,25 +1,38 @@
-# Company Network Simulation (CCNA Project)
+CCNA Company Network Lab
+Overview
 
-## Overview
+This project simulates a small company network using Cisco Packet Tracer.
+It demonstrates core networking concepts such as VLAN segmentation, inter-VLAN routing, and DHCP configuration.
 
-This project simulates a company network using Cisco Packet Tracer.
+Technologies and Concepts
+VLAN (Virtual LAN)
+Inter-VLAN Routing (Router-on-a-Stick)
+DHCP (Dynamic Host Configuration Protocol)
+Basic network design and connectivity
+Topology
 
-## Features
 
-* VLAN segmentation for departments
-* Inter-VLAN routing
-* DHCP for automatic IP assignment
 
-## Topology
 
-Network topology.png
+Configuration Summary
+Created VLANs for different departments
+Configured trunk links between switches and routers
+Implemented inter-VLAN routing using subinterfaces
+Set up DHCP pools for automatic IP assignment
+Verification
+Devices in different VLANs can communicate successfully
+PCs receive IP addresses automatically via DHCP
+Network connectivity verified using ping tests
+Files Included
+Packet Tracer file (.pkt)
+Network topology screenshot
+README documentation
+Key Learning Outcomes
+Understanding of VLAN segmentation in real networks
+Hands-on experience with routing between VLANs
+Practical knowledge of DHCP configuration
+Improved troubleshooting and network verification skills
+Author
 
-## Verification
-
-* Devices can communicate across VLANs
-* IP addresses assigned automatically
-
-## Notes
-
-This project helped me understand practical network configuration and troubleshooting.
-
+Mustafa Albazzaz
+CCNA Certified | Aspiring Network Engineer
