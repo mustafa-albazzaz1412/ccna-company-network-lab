@@ -18,7 +18,7 @@ It demonstrates core networking concepts such as VLAN segmentation, inter-VLAN r
 
 ## Topology
 
-![Network Topology](Network topology.png)
+![Network Topology](https://github.com/mustafa-albazzaz1412/ccna-company-network-lab/blob/88deacde179fdfb1efbdeda5b2bfcef7c12386fa/Network%20topology.png))
 
 ---
 
